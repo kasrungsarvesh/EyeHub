@@ -1,7 +1,13 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "https://lensify-backend-1vcn.onrender.com/api/v1",
+  // for hosting
+  // baseURL: "https://lensify-backend-1vcn.onrender.com/api/v1",
+  // baseURL: "http://localhost:8086/api/v1",
+
+  // for IIS
+  baseURL: "http://10.197.59.109:8087/api/v1",
+
   headers: {
     "Content-Type": "application/json",
   },
